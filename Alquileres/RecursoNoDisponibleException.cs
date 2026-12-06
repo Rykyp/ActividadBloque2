@@ -2,9 +2,16 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Alquileres
+namespace Alquileres;
+
+// T4, 3h
+public class RecursoNoDisponibleException : Exception
 {
-    internal class RecursoNoDisponibleException
+    public string Codigo { get; }
+
+    public RecursoNoDisponibleException(string codigo, string mensaje)
+        : base(mensaje)
     {
+        Codigo = codigo;
     }
 }
